@@ -1,6 +1,5 @@
-I am currently a Postdoctoral Fellow in the [Department of Civil and Environmental Engineering](https://www.polyu.edu.hk/cee/) at [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/) (PolyU). 
-I am fortunate to work with Prof. [You DONG](https://www.polyu.edu.hk/cee/people/academic-staff/dr-you-dong/) since Nov. 2026. 
-
+I am currently a Postdoctoral Fellow in the [Department of Civil and Environmental Engineering](https://www.polyu.edu.hk/cee/) at [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/) (PolyU), advised by
+ Prof. [You DONG](https://www.polyu.edu.hk/cee/people/academic-staff/dr-you-dong/). 
 Throughout my academic journey, I have been fortunate to learn from and work with inspiring mentors:
 
 <div class="intro-table-scroll" role="region" aria-label="Academic experience" tabindex="0">
@@ -20,7 +19,6 @@ Throughout my academic journey, I have been fortunate to learn from and work wit
         </th>
         <td>
           <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University</a> (PolyU)
-          <img class="intro-table__logo" src="{{ '/images/polyu.png' | relative_url }}" alt="">
         </td>
         <td>Prof. <a href="https://www.polyu.edu.hk/cee/people/academic-staff/dr-you-dong/">You DONG</a></td>
       </tr>
@@ -31,7 +29,6 @@ Throughout my academic journey, I have been fortunate to learn from and work wit
         </th>
         <td>
           <a href="https://hkust.edu.hk/">The Hong Kong University of Science and Technology</a> (HKUST)
-          <img class="intro-table__logo" src="{{ '/images/ust.png' | relative_url }}" alt="">
         </td>
         <td>Prof. <a href="https://www.ce.ust.hk/people/shenghan-zhang-zhangshenghan">Shenghan ZHANG</a></td>
       </tr>
@@ -42,7 +39,6 @@ Throughout my academic journey, I have been fortunate to learn from and work wit
         </th>
         <td>
           <a href="https://www.polyu.edu.hk/">PolyU</a>
-          <img class="intro-table__logo" src="{{ '/images/polyu.png' | relative_url }}" alt="">
           <a class="intro-table__affiliation" href="https://www.polyu.edu.hk/cnerc-rail">National Rail Transit Electrification and Automation Engineering Technology Research Center (Hong Kong Branch)</a>
         </td>
         <td>Prof. <a href="https://www.polyu.edu.hk/cee/~yqni/">Yi-Qing NI</a></td>
@@ -55,7 +51,6 @@ Throughout my academic journey, I have been fortunate to learn from and work wit
         </th>
         <td>
           <a href="http://nuaa.edu.cn/">Nanjing University of Aeronautics and Astronautics</a> (NUAA)
-          <img class="intro-table__logo" src="{{ '/images/nuaa.png' | relative_url }}" alt="">
         </td>
         <td>
           Prof. <a href="http://faculty.nuaa.edu.cn/cfy/en/jsxx/32714/jsxx/jsxx.htm">Fuyang CHEN</a><br>

@@ -39,3 +39,95 @@ td {
 tr, td, th {
   vertical-align: middle;
 }
+
+.intro-table-scroll {
+  margin: 0.75em 0 1.25em;
+  overflow-x: auto;
+  border: 1px solid #dbe4ef;
+  border-top: 2px solid $link-color;
+  border-radius: 0.6rem;
+
+  &:focus-visible {
+    outline: 2px solid $link-color;
+    outline-offset: 3px;
+  }
+}
+
+.intro-table {
+  min-width: 22rem;
+  margin: 0;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.94rem;
+  line-height: 1.45;
+
+  thead {
+    color: #17355f;
+    background-color: #edf3fa;
+  }
+
+  th, td {
+    padding: 0.8em 0.9em;
+    border-bottom: 1px solid #dbe4ef;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+  }
+
+  thead th:first-child,
+  thead th:last-child {
+    width: 26%;
+  }
+
+  tbody th {
+    color: #233b58;
+  }
+
+  .intro-table__detail {
+    margin-top: 0.25em;
+    color: #52647a;
+    font-size: 0.88em;
+    font-weight: normal;
+
+    time {
+      white-space: nowrap;
+    }
+  }
+
+  tbody tr:nth-child(even) {
+    background-color: #f8fafd;
+  }
+
+  tbody tr:last-child > * {
+    border-bottom: 0;
+  }
+
+  .intro-table__logo {
+    display: block;
+    width: auto;
+    height: 1.2rem;
+    margin-top: 0.3em;
+  }
+
+  .intro-table__affiliation {
+    display: block;
+    margin-top: 0.4em;
+    font-size: 0.92em;
+  }
+
+  @media (max-width: 36rem) {
+    font-size: 0.88rem;
+
+    th, td {
+      padding: 0.65em 0.55em;
+    }
+
+    thead th:first-child {
+      width: 28%;
+    }
+
+    thead th:last-child {
+      width: 27%;
+    }
+  }
+}
